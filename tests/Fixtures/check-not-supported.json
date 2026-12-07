@@ -1,0 +1,17 @@
+{
+    "id": "chk_01j2n3p4q5r6s7t8v9w0x1y2z6",
+    "type": "company",
+    "status": "not_supported",
+    "source": null,
+    "country": "BE",
+    "number": "0123456789",
+    "name": null,
+    "address": null,
+    "consultation_number": null,
+    "checked_at": "2026-11-26T09:45:00Z",
+    "cached": false,
+    "final": true,
+    "attempts": 0,
+    "error_code": null,
+    "data": {}
+}

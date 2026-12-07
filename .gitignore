@@ -1,0 +1,7 @@
+/vendor/
+composer.lock
+.composer-cache/
+/.phpunit.cache/
+.php-cs-fixer.cache
+/.zed/
+/.codegraph/

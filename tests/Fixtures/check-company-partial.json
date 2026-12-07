@@ -1,0 +1,21 @@
+{
+    "id": "chk_01j2n3p4q5r6s7t8v9w0x1y2z4",
+    "type": "company",
+    "status": "partial",
+    "source": "fr_sirene",
+    "country": "FR",
+    "number": "35600000000019",
+    "name": "LA POSTE",
+    "address": "34 ALLEE DE TURBIGO 75019 PARIS",
+    "consultation_number": null,
+    "checked_at": "2026-11-26T09:45:00Z",
+    "cached": false,
+    "final": true,
+    "attempts": 1,
+    "error_code": null,
+    "data": {
+        "naf": "5310Z",
+        "diffusion": "P",
+        "missing_fields": ["headcount"]
+    }
+}

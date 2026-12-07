@@ -1,0 +1,42 @@
+{
+    "vat": {
+        "id": "chk_01j2n3p4q5r6s7t8v9w0x1y2z3",
+        "type": "vat",
+        "status": "valid",
+        "source": "vies",
+        "country": "FR",
+        "number": "FR12345678901",
+        "name": "LA POSTE",
+        "address": null,
+        "consultation_number": "WAPI26112609450000",
+        "checked_at": "2026-11-26T09:45:00Z",
+        "cached": false,
+        "final": true,
+        "attempts": 1,
+        "error_code": null,
+        "data": {}
+    },
+    "company": {
+        "id": "chk_01j2n3p4q5r6s7t8v9w0x1y2z4",
+        "type": "company",
+        "status": "active",
+        "source": "fr_sirene",
+        "country": "FR",
+        "number": "12345678900012",
+        "name": "LA POSTE",
+        "address": "34 ALLEE DE TURBIGO 75019 PARIS",
+        "consultation_number": null,
+        "checked_at": "2026-11-26T09:45:00Z",
+        "cached": false,
+        "final": true,
+        "attempts": 1,
+        "error_code": null,
+        "data": {
+            "naf": "5310Z"
+        }
+    },
+    "consistency": {
+        "siren_match": "match",
+        "name_match": "exact"
+    }
+}

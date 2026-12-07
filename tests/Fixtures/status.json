@@ -1,0 +1,28 @@
+[
+    {
+        "source": "vies",
+        "country": "DE",
+        "last_success_at": "2026-11-26T09:45:00Z",
+        "last_failure_at": null,
+        "circuit": {
+            "state": "closed",
+            "seconds_until_reopen": 0
+        }
+    },
+    {
+        "source": "fr_sirene",
+        "country": "FR",
+        "last_success_at": null,
+        "last_failure_at": "2026-11-26T08:00:00Z",
+        "circuit": {
+            "state": "open",
+            "seconds_until_reopen": 300
+        }
+    },
+    {
+        "source": "local",
+        "country": "FR",
+        "last_success_at": "2026-11-26T09:45:00Z",
+        "last_failure_at": null
+    }
+]

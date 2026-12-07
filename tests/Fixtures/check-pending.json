@@ -1,0 +1,17 @@
+{
+    "id": "chk_01j2n3p4q5r6s7t8v9w0x1y2z5",
+    "type": "vat",
+    "status": "pending",
+    "source": "vies",
+    "country": "DE",
+    "number": "DE123456789",
+    "name": null,
+    "address": null,
+    "consultation_number": null,
+    "checked_at": null,
+    "cached": false,
+    "final": false,
+    "attempts": 0,
+    "error_code": null,
+    "data": {}
+}
